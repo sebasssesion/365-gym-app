@@ -289,12 +289,12 @@ function render() {
           i,
         ) => `<button class="${(view === "home" || view === "workout") && tab === i ? "on" : ""}" data-a="tab" data-v="${i}">
 <svg viewBox="0 0 32 32">
-<path d="${["M18 3L7 18h8l-1 11 11-16h-8z", 'M10 14C7 6 10 3 16 3s9 3 6 11c3 2 4 5 4 8 0 3-1 5-3 7H9c-2-2-3-4-3-7 0-3 1-6 4-8zM12.5 12.5C11 8 12.5 6.5 16 6.5s5 1.5 3.5 6q-3.5-1-7 0z', 'M3 12C9 9 23 9 29 12c0 6-2 10-6 10-3.5 0-4-4.5-7-4.5S12.5 22 9 22c-4 0-6-4-6-10zM5.5 13.5C11 11.5 21 11.5 26.5 13.5M3 12l-2-1M29 12l2-1',][i]}"/>
+<path d="${["M18 3L7 18h8l-1 11 11-16h-8z", 'M10 14C7 6 10 3 16 3s9 3 6 11c3 2 4 5 4 8 0 3-1 5-3 7H9c-2-2-3-4-3-7 0-3 1-6 4-8zM12.5 12.5C11 8 12.5 6.5 16 6.5s5 1.5 3.5 6q-3.5-1-7 0z', 'M7 8h3q1 0 1 1v14q0 1-1 1H7q-1 0-1-1V9q0-1 1-1zM22 8h3q1 0 1 1v14q0 1-1 1h-3q-1 0-1-1V9q0-1 1-1zM6 11H4q-1 0-1 1v8q0 1 1 1h2M26 11h2q1 0 1 1v8q0 1-1 1h-2M11 14.5h10M11 17.5h10M3 16H1.5M29 16h1.5',,][i]}"/>
 </svg>${esc(prog(id).name)} Programme</button>`,
       )
       .join("")}<button class="${view === "editor" ? "on" : ""}" data-a="editor">
 <svg viewBox="0 0 32 32">
-<path d="M5 27l2-7L22 5l5 5-15 15zM19 8l5 5"/>
+<path d="M3 29l2.4-8.3L23.1 3 29 8.9 11.3 26.6zM19.6 6.5l5.9 5.9"/>
 </svg>Editor</button>
 </nav>`;
   if (same) $("main").scrollTop = y;

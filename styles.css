@@ -477,3 +477,11 @@ nav button:after { margin-top: 3px; }            /* gap to underline */
 
 /* Footer text size */
 nav button { font-size: 6px; }
+
+/* Line up footer icons */
+nav button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
