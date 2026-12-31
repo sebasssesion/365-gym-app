@@ -451,3 +451,28 @@ main { min-height: 0; overscroll-behavior: none; }
 /* Home screen: sideways swipe only */
 main:has(.slides) { overflow: hidden; }
 .slides { overflow-y: hidden; touch-action: pan-x; }
+
+/* ===== MY ADJUSTMENTS ===== */
+
+/* Space between logo/profile and calendar */
+.top { margin-bottom: 8px; }
+
+/* Thickness of the line under each date */
+.day i { height: 5px; }
+
+/* Profile icon: outer circle */
+.round { border-width: 1px; }
+
+/* Profile icon: person inside */
+.round svg { stroke-width: 1.2; }
+
+/* Footer height */
+nav {
+  padding-top: 8px;                              /* space above icons */
+  padding-bottom: env(safe-area-inset-bottom);   /* space below labels */
+}
+nav svg { height: 26px; margin-bottom: 4px; }    /* icon size and gap to text */
+nav button:after { margin-top: 3px; }            /* gap to underline */
+
+/* Footer text size */
+nav button { font-size: 8.5px; }
