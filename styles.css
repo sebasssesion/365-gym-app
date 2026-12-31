@@ -468,8 +468,10 @@ main:has(.slides) { overflow: hidden; }
 
 /* Footer height */
 nav {
-  padding-top: 8px;                              /* space above icons */
-  padding-bottom: calc(env(safe-area-inset-bottom) - 0px);   /* space below labels */
+  padding-top: 12px;                                      /* moves everything down */
+  padding-bottom: calc(env(safe-area-inset-bottom) - 14px);
+  padding-left: 10px;                                     /* pulls outer icons inwards */
+  padding-right: 10px;
   border-top: 0.5px solid #333;
 }
 nav svg { height: 28px; margin-bottom: 4px; }    /* icon size and gap to text */
