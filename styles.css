@@ -485,3 +485,11 @@ nav button {
   align-items: center;
   justify-content: flex-start;
 }
+
+/* Visually balance the bolt and pencil */
+nav button:nth-child(1) svg path,
+nav button:nth-child(4) svg path {
+  transform: scale(0.88);
+  transform-origin: 16px 16px;
+  stroke-width: 1.93;   /* keeps the line weight matching */
+}
