@@ -426,3 +426,28 @@ nav { padding-bottom: env(safe-area-inset-bottom); }
 @media (display-mode: standalone) {
   html, body { height: 100vh; }
 }
+
+/* Stops the iOS blur behind the status bar */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #1c1c1c;
+}
+
+@media (display-mode: standalone) {
+  html, body { height: 100%; }
+}
+
+/* ===== LOCK VERTICAL SCROLLING ===== */
+html, body { overflow: hidden; overscroll-behavior: none; }
+body { position: fixed; inset: 0; }
+#app { height: 100%; }
+
+header, nav { touch-action: none; }
+
+main { min-height: 0; overscroll-behavior: none; }
+
+/* Home screen: sideways swipe only */
+main:has(.slides) { overflow: hidden; }
+.slides { overflow-y: hidden; touch-action: pan-x; }
