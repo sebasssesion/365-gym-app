@@ -503,7 +503,7 @@ nav button:nth-child(2) svg path { stroke-width: 0.71; }
 
 /* Position and gap */
 .slide {
-  padding-bottom: 120px;   /* bigger = text sits higher */
+  padding-bottom: 80px;   /* bigger = text sits higher */
   gap: 10px;              /* same space between all four items */
 }
 
@@ -523,3 +523,7 @@ nav button:nth-child(2) svg path { stroke-width: 0.71; }
   font-weight: 400;      /* not bold */
   border-bottom-width: 1px;
 }
+
+/* Gap between the slider bars and the footer */
+.dots { bottom: 28px; }
+.dots i { height: 1px; }
