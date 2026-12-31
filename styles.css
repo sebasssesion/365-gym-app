@@ -494,5 +494,5 @@ nav button:nth-child(2) svg path {
 }
 
 /* Thinner footer icon lines */
-nav svg { stroke-width: 1.2; }
-nav button:nth-child(2) svg path { stroke-width: 1.07; }
+nav svg { stroke-width: 0.8; }
+nav button:nth-child(2) svg path { stroke-width: 0.71; }
