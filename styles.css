@@ -472,7 +472,7 @@ nav {
   padding-bottom: calc(env(safe-area-inset-bottom) - 0px);
   padding-left: 10px;                                     /* pulls outer icons inwards */
   padding-right: 10px;
-  border-top: 0.5px solid #333;
+  border-top: 1px solid #333;
 }
 nav svg { height: 28px; margin-bottom: 4px; }    /* icon size and gap to text */
 nav button:after { margin-top: 3px; }            /* gap to underline */
