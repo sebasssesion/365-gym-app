@@ -469,7 +469,7 @@ main:has(.slides) { overflow: hidden; }
 /* Footer height */
 nav {
   padding-top: 8px;                              /* space above icons */
-  padding-bottom: calc(env(safe-area-inset-bottom) - 8px);   /* space below labels */
+  padding-bottom: calc(env(safe-area-inset-bottom) - 6px);   /* space below labels */
 }
 nav svg { height: 26px; margin-bottom: 4px; }    /* icon size and gap to text */
 nav button:after { margin-top: 3px; }            /* gap to underline */
