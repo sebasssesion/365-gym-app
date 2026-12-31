@@ -289,7 +289,7 @@ function render() {
           i,
         ) => `<button class="${(view === "home" || view === "workout") && tab === i ? "on" : ""}" data-a="tab" data-v="${i}">
 <svg viewBox="0 0 32 32">
-<path d="${["M18 3L7 18h8l-1 11 11-16h-8z", "M11 13C7 6 10 3 16 3s9 3 5 10c10 6 8 16 2 16H9C3 29 1 19 11 13zM12 11c0-6 8-6 8 0", "M3 12v8M8 8v16M8 16h16M24 8v16M29 12v8"][i]}"/>
+<path d="${["M18 3L7 18h8l-1 11 11-16h-8z", 'M10 14C7 6 10 3 16 3s9 3 6 11c3 2 4 5 4 8 0 3-1 5-3 7H9c-2-2-3-4-3-7 0-3 1-6 4-8zM12.5 12.5C11 8 12.5 6.5 16 6.5s5 1.5 3.5 6q-3.5-1-7 0z', 'M3 12C9 9 23 9 29 12c0 6-2 10-6 10-3.5 0-4-4.5-7-4.5S12.5 22 9 22c-4 0-6-4-6-10zM5.5 13.5C11 11.5 21 11.5 26.5 13.5M3 12l-2-1M29 12l2-1',][i]}"/>
 </svg>${esc(prog(id).name)} Programme</button>`,
       )
       .join("")}<button class="${view === "editor" ? "on" : ""}" data-a="editor">
