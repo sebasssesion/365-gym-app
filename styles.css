@@ -455,7 +455,7 @@ main:has(.slides) { overflow: hidden; }
 /* ===== MY ADJUSTMENTS ===== */
 
 /* Space between logo/profile and calendar */
-.top { margin-bottom: 8px; }
+.top { margin-bottom: 10px; }
 
 /* Thickness of the line under each date */
 .day i { height: 5px; }
@@ -475,4 +475,4 @@ nav svg { height: 26px; margin-bottom: 4px; }    /* icon size and gap to text */
 nav button:after { margin-top: 3px; }            /* gap to underline */
 
 /* Footer text size */
-nav button { font-size: 8.5px; }
+nav button { font-size: 5px; }
