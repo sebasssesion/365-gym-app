@@ -469,7 +469,7 @@ main:has(.slides) { overflow: hidden; }
 /* Footer height */
 nav {
   padding-top: 10px;                                      /* moves everything down */
-  padding-bottom: calc(env(safe-area-inset-bottom) - 8px);
+  padding-bottom: calc(env(safe-area-inset-bottom) - 2px);
   padding-left: 10px;                                     /* pulls outer icons inwards */
   padding-right: 10px;
   border-top: 0.5px solid #333;
