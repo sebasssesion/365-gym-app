@@ -47,6 +47,7 @@ const add = (d, n) => {
 };
 const today = iso(new Date());
 const shown = new Set();
+let started = false;
 let date = today,
   view = "home",
   tab = 0,
@@ -128,7 +129,7 @@ function header() {
 <div class="week">${DN.map((n, i) => {
     const d = add(m, i),
       k = iso(d);
-    return `<button class="day ${k === date ? "on" : ""} ${k === today ? "today" : ""}" data-a="date" data-v="${k}">${n}<b>${String(d.getDate()).padStart(2, "0")}</b>
+    return `<button class="day ${started && k === date ? "on" : ""} ${started && k === today ? "today" : ""}" data-a="date" data-v="${k}">${n}<b>${String(d.getDate()).padStart(2, "0")}</b>
 <i>
 </i>
 </button>`;
@@ -287,7 +288,7 @@ function render() {
         (
           id,
           i,
-        ) => `<button class="${(view === "home" || view === "workout") && tab === i ? "on" : ""}" data-a="tab" data-v="${i}">
+        ) => `<button class="${started && (view === "home" || view === "workout") && tab === i ? "on" : ""}" data-a="tab" data-v="${i}">
 <svg viewBox="0 0 32 32">
 <path d="${["M18 3L7 18h8l-1 11 11-16h-8z", 'M10 14C7 6 10 3 16 3s9 3 6 11c3 2 4 5 4 8 0 3-1 5-3 7H9c-2-2-3-4-3-7 0-3 1-6 4-8zM12.5 12.5C11 8 12.5 6.5 16 6.5s5 1.5 3.5 6q-3.5-1-7 0z', 'M7 8h3q1 0 1 1v14q0 1-1 1H7q-1 0-1-1V9q0-1 1-1zM22 8h3q1 0 1 1v14q0 1-1 1h-3q-1 0-1-1V9q0-1 1-1zM6 11H4q-1 0-1 1v8q0 1 1 1h2M26 11h2q1 0 1 1v8q0 1-1 1h-2M11 14.5h10M11 17.5h10M3 16H1.5M29 16h1.5',,][i]}"/>
 </svg>${esc(prog(id).name)}</button>`,
@@ -348,7 +349,11 @@ document.onclick = (e) => {
     view = a;
     edit = null;
   }
-  if (a === "date") date = v;
+  if (a === "date") {
+    date = v;
+    started = true;
+  }
+  if (a === "open") started = true;
   if (a === "ex") shown.has(v) ? shown.delete(v) : shown.add(v);
   if (a === "tab") {
     tab = +v;
