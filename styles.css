@@ -417,3 +417,12 @@ nav button:after {
 nav .on:after {
   background: #fff;
 }
+
+/* ===== FULL SCREEN ON IPHONE ===== */
+:root { padding-top: 0; padding-bottom: 0; }
+header { padding-top: calc(env(safe-area-inset-top) + 6px); background: #1c1c1c; }
+nav { padding-bottom: env(safe-area-inset-bottom); }
+
+@media (display-mode: standalone) {
+  html, body { height: 100vh; }
+}
