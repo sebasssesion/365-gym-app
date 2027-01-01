@@ -395,7 +395,9 @@ document.onclick = (e) => {
         id: edit,
         name: $("#n").value.trim() || "Untitled",
         desc: $("#d").value.trim(),
-        body: $("#b").value,
+        body: $("#b").value.replace(/^(?!\s*[#@]).*$/gm, (line) =>
+          line.replace(/\s*\/\s*/g, " | "),
+        ),
         img: photo,
       },
       i = S.progs.findIndex((x) => x.id === edit);
