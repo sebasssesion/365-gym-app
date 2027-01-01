@@ -458,3 +458,8 @@ setInterval(() => {
     );
 }, 500);
 render();
+
+// Refresh when the app is reopened on a new day
+document.addEventListener("visibilitychange", () => {
+  if (!document.hidden && iso(new Date()) !== today) location.reload();
+});
